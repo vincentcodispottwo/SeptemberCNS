@@ -10,6 +10,12 @@ provider "aws" {
   region = "us-east-1"
 }
 
+[default]
+aws_access_key_id = AKIA2T2SJH6M73EJXCUG
+aws_secret_access_key = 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
+output = json
+region = us-east-2
+
 data "aws_caller_identity" "current" {}
 
 
